@@ -1,0 +1,26 @@
+// 轻食日记主题变量
+$theme: #7BC89C;
+$accent: #FFB26B;
+
+$uni-primary: #7BC89C;
+$uni-color-primary: #7BC89C;
+$uni-color-success: #7BC89C;
+$uni-color-warning: #FFB26B;
+$uni-color-error: #F07B65;
+
+$uni-text-color: #263A30;
+$uni-text-color-grey: #8A9A92;
+$uni-text-color-placeholder: #AAB8B0;
+$uni-bg-color: #FFFFFF;
+$uni-bg-color-grey: #F5F8F4;
+$uni-bg-color-hover: #EDF6F0;
+$uni-border-color: #E6EEE8;
+
+// 覆盖 uView Plus 主题色（!default 变量需在引入前赋值）
+$u-primary: #7BC89C;
+$u-success: #7BC89C;
+$u-warning: #FFB26B;
+$u-error: #F07B65;
+$u-info: #8A9A92;
+
+@import 'uview-plus/theme.scss';

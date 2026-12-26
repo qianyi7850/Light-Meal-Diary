@@ -1,0 +1,9 @@
+{
+  "name": "qingshi-diary",
+  "version": "1.0.0",
+  "private": true,
+  "description": "轻食日记 - uni-app Vue3 健康饮食记录 App",
+  "dependencies": {
+    "uview-plus": "^3.8.138"
+  }
+}
